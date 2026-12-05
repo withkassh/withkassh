@@ -36,7 +36,7 @@ export const projects: Project[] = [
     name: "Somnarchitect",
     description: "Pixel-art puzzle game made for Bezi Jam 15 — theme: Unreal + Blueprint.",
     tags: ["Game jam", "HTML", "Pixel art"],
-    image: "/somnarchitect.png",
+    image: "/somnarchitect.jpg",
   },
 ];
 
