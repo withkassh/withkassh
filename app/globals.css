@@ -148,7 +148,7 @@ h1, h2, h3, p { margin: 0; }
 .about { display: grid; grid-template-columns: 228px 1fr; gap: 32px; margin-top: 70px; }
 .polaroid {
   margin: 8px 0 0;
-  padding: 11px 11px 0;
+  padding: 11px 11px 44px;
   width: 225px;
   height: fit-content;
   background: #fff;
