@@ -9,7 +9,6 @@ export default function Polaroid() {
     <figure className="polaroid">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={src} alt="Portrait of Kassh" onError={() => setSrc("/portrait-placeholder.svg")} />
-      <figcaption>with kassh</figcaption>
     </figure>
   );
 }
