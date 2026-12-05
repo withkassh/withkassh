@@ -4,16 +4,16 @@ export const site = {
   name: "Kasshley Vinluan",
   handle: "withkassh",
   // TODO: replace with your real email
-  email: "hello@alexmorgan.design",
+  email: "withkassh@gmail.com",
   // TODO: put your GitHub username here (e.g. "kasshley") to show your real contributions
-  githubUsername: "",
+  githubUsername: "withkassh",
   city: "Baguio",
   timeZone: "Asia/Manila",
   links: {
     // TODO: replace with your real profile links
-    linkedin: "https://www.linkedin.com/",
-    github: "https://github.com/",
-    instagram: "https://www.instagram.com/",
+    linkedin: "https://www.linkedin.com/feed/",
+    github: "https://github.com/withkassh",
+    instagram: "https://www.instagram.com/thsxainzz",
   },
 };
 
