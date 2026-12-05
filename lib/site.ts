@@ -31,6 +31,7 @@ export const projects: Project[] = [
     name: "Quarto",
     description: "Student-housing marketplace app for Baguio.",
     tags: ["Full-stack", "Marketplace"],
+    image: "/quarto.png",
   },
   {
     name: "Somnarchitect",

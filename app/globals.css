@@ -156,6 +156,12 @@ h1, h2, h3, p { margin: 0; }
   transform: rotate(-3deg);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.08);
 }
+
+.polaroid:hover {
+  transform: rotate(-3deg) translateY(-6px);
+  box-shadow: 0 24px 44px rgba(0, 0, 0, 0.22), 0 6px 12px rgba(0, 0, 0, 0.10);
+}
+
 .polaroid img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--surface); }
 .polaroid figcaption { padding: 14px 0 16px; text-align: center; font-weight: 600; font-size: 14px; letter-spacing: -0.01em; }
 .about h1 { font-weight: 900; font-size: 44px; letter-spacing: -0.035em; line-height: 1.2; }
