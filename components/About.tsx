@@ -42,10 +42,9 @@ export default function About() {
       <Polaroid />
       <div className="about-text">
         <h1>Hi, I’m Kassh.</h1>
-        <p className="roles">Video editor, full-stack developer &amp; AI engineer.</p>
         <p className="bio">
           I’m <strong>{site.name}</strong>, a <strong>2nd-year BSCS student at Saint Louis University</strong>,{" "}
-          <Pill icon={<PlayIcon />}>freelance video editor</Pill>,{" "}
+          <Pill icon={<PlayIcon />}>Freelance Video Editor</Pill>,{" "}
           <Pill icon={<CodeIcon />}>Full-Stack Developer</Pill>, and{" "}
           <Pill icon={<SparkleIcon />}>AI Engineer</Pill>.
         </p>
