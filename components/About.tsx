@@ -41,7 +41,7 @@ export default function About() {
     <section className="about">
       <Polaroid />
       <div className="about-text">
-        <h1>Hi, I’m Kassh.</h1>
+        <h1>Hi, I’m Kassh at kakanta ka whether u like it or not.</h1>
         <p className="bio">
           I’m <strong>{site.name}</strong>, a <strong>2nd-year BSCS student at Saint Louis University</strong>,{" "}
           <Pill icon={<PlayIcon />}>Freelance Video Editor</Pill>,{" "}
